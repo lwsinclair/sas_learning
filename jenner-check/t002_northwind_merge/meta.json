@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_northwind_merge",
+  "source_file": "Third.sas",
+  "source_blob_sha": "65251416a8a3b30e59f472b3bf9dc9b7274e75f4",
+  "source_commit": "ce0e3e55b0ebf4769829539a4054e2189c6e23a8",
+  "tier": "real_data",
+  "notes": "Northwind data pipeline from Third.sas: reads Customer/Order/Employee DAT+CSV files, sorts, merges into NW_Shipping_Information, filters into no-ShippedDate and ShipVia=3 subsets, combines and prints. Hardcoded SAS-Studio paths replaced with ./input/ relative paths; mock Northwind sample data created."
+}

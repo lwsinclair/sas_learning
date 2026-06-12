@@ -1,0 +1,23 @@
+                                                 NW Sorted Information                                                  
+
+  Obs   LASTNAME  FIRSTNAME         COMPANYNAME       CONTACTNAME         PHONE  ORDERID  SHIPPEDDATE  SHIPVIA
+    1                        AlfredsFutterkiste  MariaAnders       030-0074321         .   .                 .
+    2                        AnaTrujillo         AnaTrujillo       555-4729            .   .                 .
+    3                        AntonioMoreno       AntonioMoreno     555-3932            .   .                 .
+    4                        AroundtheHorn       ThomasHardy       555-7788            .   .                 .
+    5                        BerglundsSnabbkop   ChristinaB        0921-123465         .   .                 .
+    6                        BlauerSeeDelikate   HannaMoos         0621-08460          .   .                 .
+    7                        BolidoComidas       MartinSommer      91-555-2282         .   .                 .
+    8                        BonApp              LaurenceLebihan   91.24.45.40         .   .                 .
+    9                        BottomDollarMkts    ElizabethLincoln  604-555-4729        .   .                 .
+   10                        BSBeverages         VictoriaAshworth  171-555-1212        .   .                 .
+   11  Leverling  Janet                                                            10266   .                 2
+   12  King       Robert                                                               .   .                 .
+   13  Peacock    Margaret                                                         10259   07/25/1996        3
+   14  Peacock    Margaret                                                         10257   07/22/1996        3
+   15  Buchanan   Steven                                                           10248   07/16/1996        3
+   16  Suyama     Michael                                                          10264   08/23/1996        3
+   17  Callahan   Laura                                                            10262   07/25/1996        3
+   18  Dodsworth  Anne                                                             10263   07/31/1996        3
+   19  Dodsworth  Anne                                                             10255   07/15/1996        3
+

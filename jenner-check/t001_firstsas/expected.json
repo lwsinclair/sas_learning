@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T16:10:49Z",
+  "_captured_run_id": "r_019ebc996eff7e608ec38fc388b2f8c6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.demographics (10 rows, 8 columns)",
+    "NOTE: Wrote mydemographics (10 rows, 11 columns)",
+    "NOTE: Wrote limited_demographics (10 rows, 7 columns)",
+    "NOTE: PROC PRINT completed: 10 observations printed",
+    "NOTE: PROC CONTENTS completed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

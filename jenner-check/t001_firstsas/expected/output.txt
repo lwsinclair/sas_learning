@@ -1,0 +1,77 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.demographics
+Observations:  10
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  ---------------
+  1  Cont             Char      2          Cont
+  2  FemaleSchoolpct   Num      8          FemaleSchoolpct
+  3  ISO              Char      3          ISO
+  4  ISOName          Char     40          ISOName
+  5  MaleSchoolpct     Num      8          MaleSchoolpct
+  6  pop               Num      8          pop
+  7  PopPovertypct     Num      8          PopPovertypct
+  8  popUrban          Num      8          popUrban
+
+-------------------------------------------------------------------------------
+
+                                                 Extended Demographics                                                  
+
+
+  Obs  CONT  ISO       ISONAME         POP  POPURBAN  POPPOVERTYPCT  MALESCHOOLPCT  FEMALESCHOOLPCT     APPROX_URBANPOP   APPROX_POVERTYPOP  GENDERENROLLMENT
+-----  ----  ---  ------------  ----------  --------  -------------  -------------  ---------------  ------------------  ------------------  ----------------
+    1  AF    DZA  Algeria         44616624      0.74           0.06           0.95             0.87  33016301.759999998          2676997.44              0.08
+    2  AF    EGY  Egypt          102334404      0.43            0.1            0.9             0.75         44003793.72          10233440.4              0.15
+    3  AF    ETH  Ethiopia       114963588      0.22           0.24           0.51             0.41         25291989.36  27591261.119999997               0.1
+    4  AS    CHN  China         1439323776      0.61           0.01           0.98             0.95        877987503.36         14393237.76              0.03
+    5  AS    IND  India         1380004385      0.35           0.22           0.87              0.7  483001534.74999994         303600964.7              0.17
+    6  AS    IDN  Indonesia      273523615      0.57            0.1           0.93             0.89  155908460.54999998          27352361.5              0.04
+    7  EU    DEU  Germany         83783942      0.77           0.01           0.99             0.99         64513635.34           837839.42                 0
+    8  EU    FRA  France          65273511      0.82           0.01           0.99             0.99  53524279.019999996           652735.11                 0
+    9  AM    USA  UnitedStates   331002651      0.83           0.11           0.96             0.95        274732200.33         36410291.61              0.01
+   10  AM    BRA  Brazil         212559417      0.87           0.09           0.94             0.95        184926692.79  19130347.529999997             -0.01
+
+                                                  Limited Demographics                                                  
+
+  Obs  CONT  ISO       ISONAME         POP  GENDERENROLLMENT   APPROX_POVERTYPOP     APPROX_URBANPOP
+    1  AF    DZA  Algeria         44616624              0.08          2676997.44  33016301.759999998
+    2  AF    EGY  Egypt          102334404              0.15          10233440.4         44003793.72
+    3  AF    ETH  Ethiopia       114963588               0.1  27591261.119999997         25291989.36
+    4  AS    CHN  China         1439323776              0.03         14393237.76        877987503.36
+    5  AS    IND  India         1380004385              0.17         303600964.7  483001534.74999994
+    6  AS    IDN  Indonesia      273523615              0.04          27352361.5  155908460.54999998
+    7  EU    DEU  Germany         83783942                 0           837839.42         64513635.34
+    8  EU    FRA  France          65273511                 0           652735.11  53524279.019999996
+    9  AM    USA  UnitedStates   331002651              0.01         36410291.61        274732200.33
+   10  AM    BRA  Brazil         212559417             -0.01  19130347.529999997        184926692.79
+
+                                                  Limited Demographics                                                  
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: limited_demographics
+Observations:  10
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----------------
+  1  approx_povertypop   Num      8          approx_povertypop
+  2  approx_urbanpop     Num      8          approx_urbanpop
+  3  Cont               Char      2          Cont
+  4  genderenrollment    Num      8          genderenrollment
+  5  ISO                Char      3          ISO
+  6  ISOName            Char     40          ISOName
+  7  pop                 Num      8          pop
+
+-------------------------------------------------------------------------------
+

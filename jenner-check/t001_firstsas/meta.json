@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_firstsas",
+  "source_file": "FirstSAS.sas",
+  "source_blob_sha": "bc229c558fb4d4b6643728cbe3db25531d7cf3b6",
+  "source_commit": "ce0e3e55b0ebf4769829539a4054e2189c6e23a8",
+  "tier": "real_data",
+  "notes": "Core demographics DATA step from FirstSAS.sas: creates mydemographics from sashelp.demographics (substituted with inline DATALINES mock), derives approx_urbanpop, approx_povertypop, genderenrollment columns; exercises PROC CONTENTS and PROC PRINT."
+}

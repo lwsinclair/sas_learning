@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T16:20:00Z",
+  "_captured_run_id": "r_019ebc9e628f79e09066f63646a84802",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote NW_CUSTOMER_DATA (10 rows, 11 columns)",
+    "NOTE: Wrote NW_Order_Data (20 rows, 9 columns)",
+    "NOTE: Wrote NW_Employee_Data (9 rows",
+    "NOTE: Wrote NW_Shipping_Information",
+    "NOTE: PROC PRINT completed: 19 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
